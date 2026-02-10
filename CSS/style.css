@@ -1,0 +1,1055 @@
+/* ================= RESET & BASE ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  line-height: 1.6;
+  color: hsl(243, 87%, 12%);
+}
+
+:root {
+  --blue: hsl(224, 93%, 58%);
+  --dark-blue: hsl(243, 87%, 12%);
+  --gray-bg: hsl(240, 75%, 98%);
+  --cta-bg: hsl(238, 22%, 44%);
+  --link: hsl(170, 45%, 43%);
+}
+
+/* ================= CONTAINER ================= */
+.whole {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ================= HEADER ================= */
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 1.5rem;
+}
+
+.icon {
+  height: 32px;
+}
+
+.tb {
+  display: flex;
+  gap: 2rem;
+}
+
+.topbutton {
+  background: none;
+  border: none;
+  font-family: 'Raleway', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.topbutton:hover {
+  color: var(--blue);
+}
+
+/* ================= HERO SECTION ================= */
+.illu1 {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  padding: 4rem 1.5rem;
+}
+
+.headt {
+  flex: 1;
+}
+
+.illu1 h1 {
+  font-family: 'Raleway', sans-serif;
+  font-size: 2.3rem;
+  margin-bottom: 1rem;
+}
+
+.illu1 p {
+  margin-bottom: 1.5rem;
+  max-width: 520px;
+  font-family: 'Open Sans' sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.img1 {
+  flex: 1;
+}
+
+/* ================= EMAIL FORM ================= */
+.email-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 520px;
+  margin-left: -20px;
+}
+
+
+.email-form input {
+  flex: 2;
+  padding: 0.8rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.email-form input::placeholder {
+  opacity: 0.5;
+}
+
+.email-form button {
+  flex: 1;
+  background: var(--blue);
+  font-family: 'Raleway' sans-serif;
+  font-size: 10px;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.email-form button:hover {
+  background: #74aae4;
+}
+
+/* ================= CURVE IMAGE ================= */
+.imgdbg {
+  width: 100%;
+}
+
+/* ================= PRODUCTIVE SECTION ================= */
+.illu21 {
+  display: flex;
+  gap: 4rem;
+  padding: 4rem 1.5rem;
+  background: var(--gray-bg);
+}
+
+.stay {
+  flex: 1;
+}
+
+.stay h2 {
+  font-family: 'Raleway', sans-serif;
+  font-size: 29px;
+  margin-bottom: 1rem;
+}
+
+.stay p {
+  margin-bottom: 1rem;
+  font-family: 'Open Sans' sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.stay hr {
+  width: 30.3%;
+  color: aquamarine;
+  margin-top: -3.7%;
+}
+
+.fyl {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--link);
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.fyl img {
+  width: 18px;
+  margin-top: -13px;
+}
+
+.fy{    
+  color: hsl(170, 45%, 43%);  
+  text-decoration-color: hsl(170, 45%, 43%);
+  font-family: 'Open Sans' sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.personal {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  max-width: 330px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.aste {
+  font-size: 2rem;
+  transform: rotate(180deg);
+  margin-right: 265px;
+  font-weight: bold;
+  margin-bottom: -10%
+}
+
+.stae {
+  font-size: 0.9rem;
+  margin: 0.8rem 0;
+}
+
+.perso {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.ava {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.personal-T {
+  font-family: 'Raleway', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.personal-T2 {
+  font-size: 0.5rem;
+}
+
+/* ================= ILLUSTRATION 2 ================= */
+.ndimg {
+  max-width: 500px;
+}
+
+/* ================= CTA SECTION ================= */
+.illu3 {
+  background: var(--cta-bg);
+  color: white;
+  display: flex;
+  gap: 4rem;
+  padding: 4rem 1.5rem;
+}
+
+.illu31 {
+  flex: 1;
+}
+
+.illu31 h2 {
+  font-family: 'Raleway', sans-serif;
+  margin-bottom: 1rem;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.illu31 p{
+  font-family: 'Open Sans' sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.email-form1 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-right: 100px;
+}
+
+.email-form1 input[type="email"] {
+  font-size: 10px;
+  width: 500px;
+}
+
+.email-form1 input {
+  padding: 0.9rem;
+  border-radius: 4px;
+  border: none;
+}
+
+.email-form1 input::placeholder {
+  opacity: 0.5;
+}
+
+.get {
+  width: 200px;
+}
+
+.email-form1 button {
+  background: var(--blue);
+  color: white;
+  border: none;
+  font-family: 'Raleway' sans-serif;
+  padding: 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.email-form1 button:hover {
+  background: #74aae4;
+}
+
+/* ================= FOOTER ================= */
+.footy {
+  background: var(--dark-blue);
+  color: white;
+  padding: 4rem 1.5rem;
+}
+
+.ftl {
+  width: 120px;
+  filter: brightness(0) invert(1);
+  margin-bottom: 2rem;
+}
+
+.footy0 {
+  display: flex;
+  gap: 10rem;
+  line-height: 2.5rem;
+}
+
+.footy1,
+.footy2,
+.footy3 {
+  font-size: 11px;
+}
+
+
+.phone {
+  display: flex;
+}
+
+.phone:hover {
+  filter: invert(47%) sepia(35%) saturate(543%) hue-rotate(198deg) brightness(89%);
+  cursor: pointer;
+}
+
+.phonei {
+  width: 15px;
+  height: 15px;
+  margin-top: 11px;
+}
+
+
+.emaili {
+  width: 15px;
+  height: 15px;
+  margin-top: 11px;
+}
+
+.email0 {
+  display: flex;
+}
+
+.email0:hover {                                                                                                                                                                                                                                    
+  filter: invert(47%) sepia(35%) saturate(543%) hue-rotate(198deg) brightness(89%);
+  cursor: pointer;
+}
+
+.footy21,
+.footy31 {
+  cursor: pointer;
+
+}
+
+.footy21:hover {
+  color: hsl(238, 22%, 44%);
+
+}
+
+.footy31:hover {
+  color: hsl(238, 22%, 44%);
+  font-family: 'Raleway' sans-serif;
+  font-weight: 400;                                                                                                                                                                                                                       
+}
+
+.soc-container {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 10%;
+
+}
+
+.soc {
+    width: 15px;                  
+    height: 15px;
+    border-radius: 50%;           
+    background-color: transparent;       /* keep background transparent */
+    border: 1px solid white;            /* white circular border */
+    display: flex;
+    flex-direction: row;
+    align-items: center;          
+    justify-content: center;      
+    cursor: pointer;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+    gap: 0.5rem;
+}
+
+.soc img {
+    width: 10px;                  
+    height: 9px;
+    filter: brightness(0) invert(1);  /* make icon white */
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.soc:hover {
+    transform: scale(1.1);        /* slightly bigger circle */
+    border-color: rgb(255, 255, 255);            /* border changes to pink on hover */
+}
+
+.soc:hover img {
+    filter: invert(47%) sepia(35%) saturate(543%) hue-rotate(198deg) brightness(89%);
+    transform: scale(1.2);         /* slightly bigger icon */
+}
+
+
+
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+  .icon {
+    width: 60px;
+    height: 17px;
+  }
+
+  .topbutton {
+    font-size: 0.8rem;
+  }
+
+  .illu1,
+  .illu21,
+  .illu3,
+  .footy0 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .illu1 {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .headt h1 {
+    font-size: 1.5rem;
+  }
+
+  .headt p {
+    font-size: 0.65rem;
+    align-items: center;
+  }
+
+  .illu2{
+    position: relative;;
+  }
+
+  .ndimg{
+    position: absolute;
+    top: 0;
+    margin-top: 10%;  
+    width: 300px;    
+    height: 250px;
+  }
+
+  .stay{
+    margin-top: 100%;
+  }
+
+  /* Style the form itself */
+  .email-form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #email{
+    border: 1px solid;
+  }
+
+/* Style the email input field */
+  .email-form input[type="email"] {
+    width: 91.5%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+    font-size: 18px;
+    margin-left: 7%;
+  }
+
+  .email-form input::placeholder{
+    opacity: 0.5;
+  }
+
+
+
+/* Style the submit button */
+  .email-form button {
+    background-color: #007bff; /* Blue color for the button */
+    color: white;
+    width:92%;
+    height: 600%;
+    padding: 12px;
+    font-family: 'Raleway' sans-serif;
+    font-size: 18px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 20%;
+    margin-left: 7%;
+  }
+
+  .email-form button:hover {
+    background-color: #74aae4; /* Darker blue on hover */
+  }
+
+
+
+
+  .personal {
+    margin: 2rem auto;
+  }
+
+  .ndimg {
+    width: 100%;
+  }
+
+  .stay h2{
+    font-size: 18px;
+  }
+
+  .stay p{
+    font-family: 'Open Sans' sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    margin-bottom: 4%;
+    text-align: left;
+    
+  }
+
+  .stay hr{
+    width: 55.3%;
+    color: aquamarine;
+    margin-top: -2%;
+    margin-left: 22%;
+    size: 2px;
+  }
+
+  .stae{
+    margin-bottom: 5%;
+    font-family: 'Open Sans' sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5rem;
+    text-align: left;
+  }
+  .email-form1{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: -20%;
+    justify-content: center;
+    margin-left: 15%;
+    width: 100%;
+  }
+
+  #email1{
+    background-color: white;
+    border: 1px solid;
+  }
+
+  /* Style the email input field */
+  .email-form1 input[type="email"] {
+    width: 70%;
+    height: 50px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+    font-size: 10px;
+    margin-bottom: -2%;
+  }
+
+
+  .email-form1 input::placeholder {
+    opacity: 0.5;
+  }
+
+
+  /* Style the submit button */
+  .email-form1 button {
+    background-color: #007bff; /* Blue color for the button */
+    color: white;
+    width: 70%;
+    height: 50px;
+    padding: 0px;
+    font-family: 'Raleway' sans-serif;
+    font-size: 11px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .email-form1 button:hover {
+    background-color: #74aae4; /* Darker blue on hover */
+  }
+
+  .footy{
+    height: 600px;
+  }
+
+
+  .footy2 {
+    align-self: flex-start;
+    margin-top: -8rem;
+    text-align: left;
+    line-height: 2rem;
+  }
+
+  .footy3 {
+    align-self: flex-start;
+    margin-top: -8rem;
+    text-align: left;
+    line-height: 2rem;
+  }
+
+  .footy21:hover {
+    color: hsl(238, 22%, 44%);
+
+  }
+
+  .soc-container {
+    justify-content: center;
+    margin-top: -8rem;
+  }
+}
+
+
+@media (min-width: 2560px) {
+  .icon {
+    width: 180px;
+    height: 57px;
+    margin-left: -300%;
+  }
+
+  .tb {
+    display: flex;
+    gap: 5rem;  
+    margin-right: -550px;
+  }
+
+  .topbutton {
+    background: none;
+    border: none;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    cursor: pointer;
+  }
+
+  .topbutton:hover {
+    color: var(--blue);
+  }
+
+  /* ================= HERO SECTION ================= */
+  .illu1 {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    padding: 4rem 1.5rem;
+  }
+
+  .headt {
+    flex: 1;
+    margin-left: -550px;
+  }
+
+  .illu1 h1 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .illu1 p {
+    margin-bottom: 1.5rem;
+    max-width: 920px;
+    font-family: 'Open Sans' sans-serif;
+    font-size: 29px;
+    font-weight: 400;
+  }
+
+  .img1 {
+    flex: 1;
+    width: 700px;
+    margin-right: -500px;
+  }
+
+  .i1{
+    width: 1000px;
+  }
+
+  /* ================= EMAIL FORM ================= */
+  .email-form {
+   display: flex;
+    gap: 1rem;
+    max-width: 720px;
+    height: 50px;
+    margin-left: -20px;
+  }
+
+
+  .email-form input {
+    flex: 2;
+    padding: 0.8rem;
+    border-radius: 4px;
+    border: 4px solid #ccc;
+    font-size: 20px;
+  }
+
+  .email-form input::placeholder {
+    opacity: 0.5;
+  }
+
+  .email-form button {
+    flex: 1;
+    background: var(--blue);
+    font-family: 'Raleway' sans-serif;
+    font-size: 20px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .email-form button:hover {
+    background: #74aae4;
+  }
+
+  /* ================= CURVE IMAGE ================= */
+  .imgdbg {
+    width: 4000px;
+  }
+
+  .illu2{
+    width: 2580px;
+    margin-left: -700px;
+  }
+
+  /* ================= PRODUCTIVE SECTION ================= */  
+  .illu21 {
+    display: flex;
+    gap: 4rem;
+    padding: 4rem 1.5rem;
+    background: var(--gray-bg);
+  }
+
+  .stay {
+    flex: 1;
+    margin-left: 15%;
+    width: 1000px;
+  }
+
+  .stay h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .stay p {
+    margin-bottom: 1rem;
+    font-family: 'Open Sans' sans-serif;
+    font-size: 29px;
+    font-weight: 400;
+  }
+
+  .arrow2{
+    height: 27px;
+
+  }
+
+  .stay hr {
+    width: 27.3%;
+    color: rgb(40, 161, 121);
+    margin-top: -1.7%;
+    border: 1px solid;
+  }
+
+  .fyl {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--link);
+    cursor: pointer;
+    margin-top: 0.5rem;
+  }
+
+  .fyl img {
+    width: 18px;
+    margin-top: -13px;
+  }
+
+  .fy{    
+    color: hsl(170, 45%, 43%);  
+    text-decoration-color: hsl(170, 45%, 43%);
+    font-family: 'Open Sans' sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+  }
+
+  .personal {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    max-width: 570px;
+    height: 330px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+    margin-left: 15%;
+  }
+
+  .aste {
+    font-size: 4rem;
+    transform: rotate(180deg);
+    margin-right: 460px;
+    font-weight: bold;
+    margin-bottom: -10%
+  }
+
+  .stae {
+    font-size: 1.4rem;
+    margin: 0.8rem 0;
+    margin-left: 5%;
+  }
+
+  .perso {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-left: 5%;
+  }
+
+  .ava {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+
+  .personal-T {
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  .personal-T2 {
+    font-size: 0.7rem;
+  }
+
+  /* ================= ILLUSTRATION 2 ================= */
+  .ndimg {
+    max-width: 1000px;
+    margin-left: 30%;
+  }
+
+  /* ================= CTA SECTION ================= */
+  .illu3 {
+    background: var(--cta-bg);
+    color: white;
+    display: flex;
+    gap: 4rem;
+    padding: 4rem 1.5rem;
+    width: 2560px;
+    margin-left: -689px;
+    height: 400px;
+  }
+
+  .illu31 {
+    flex: 1;
+    margin-left: 6%;
+  }
+
+  .illu31 h2 {
+    font-family: 'Raleway', sans-serif;
+    margin-bottom: 1rem;
+    font-size: 3.2rem;
+    font-weight: 700;
+  }
+
+  .illu31 p{
+    font-family: 'Open Sans' sans-serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+  }
+
+  .email-form1 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 400px;
+  }
+
+  .email-form1 input[type="email"] {
+    font-size: 20px;
+    width: 700px;
+  }
+
+  .email-form1 input {
+    padding: 0.9rem;
+    border-radius: 4px;
+    border: none;
+    height: 60px;
+  }
+
+  .email-form1 input::placeholder {
+    opacity: 0.5;
+  }
+
+  .get {
+    width: 300px;
+  }
+
+  .email-form1 button {
+    background: var(--blue);
+    color: white;
+    border: none;
+    font-family: 'Raleway' sans-serif;
+    padding: 0.9rem;
+    border-radius: 4px;
+    cursor: pointer;
+    height: 60px;
+    font-size: 20px;
+  }
+
+  .email-form1 button:hover {
+    background: #74aae4;
+  }
+
+/* ================= FOOTER ================= */
+  .footy {
+    background: var(--dark-blue);
+    color: white;
+    padding: 4rem 1.5rem;
+    width: 2560px;
+    margin-left: -689px;
+  }
+
+  .ftl {
+    width: 180px;
+    filter: brightness(0) invert(1);
+    margin-bottom: 2rem;
+    margin-left: 6%;
+  }
+
+  .footy0 {
+    display: flex;
+    gap: 22rem;
+    line-height: 4.5rem;
+    margin-left: 6%;
+  }
+
+  .footy1,
+  .footy2,
+  .footy3 {
+    font-size: 1.6rem;
+  }
+
+
+  .phone {
+    display: flex;
+  }
+
+  .phone:hover {
+    filter: invert(47%) sepia(35%) saturate(543%) hue-rotate(198deg) brightness(89%);
+    cursor: pointer;
+  }
+
+  .phonei {
+    width: 24px;
+    height: 24px;
+    margin-top: 25px;
+  }
+
+
+  .emaili {
+    width: 24px;
+    height: 24px;
+    margin-top: 25px;
+  }
+
+  .email0 {
+    display: flex;
+  }
+
+  .email0:hover {                                                                                                                                                                                                                                    
+    filter: invert(47%) sepia(35%) saturate(543%) hue-rotate(198deg) brightness(89%);
+    cursor: pointer;
+  }
+
+  .footy21,
+  .footy31 {
+    cursor: pointer;
+
+  }
+
+  .footy21:hover {
+    color: hsl(238, 22%, 44%);
+  }
+
+  .footy31:hover {
+    color: hsl(238, 22%, 44%);
+    font-family: 'Raleway' sans-serif;
+    font-weight: 400;                                                                                                                                                                                                                       
+  }
+
+  .soc-container {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 25%;
+
+  }
+
+  .soc {
+    width: 32px;                  
+    height: 32px;
+    border-radius: 50%;           
+    background-color: transparent;       /* keep background transparent */
+    border: 1px solid white;            /* white circular border */
+    display: flex;
+    flex-direction: row;
+    align-items: center;          
+    justify-content: center;      
+    cursor: pointer;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+    gap: 0.5rem;
+  }
+
+  .soc img {
+    width: 18px;                  
+    height: 17px;
+    filter: brightness(0) invert(1);  /* make icon white */
+    transition: filter 0.3s ease, transform 0.3s ease;
+  }
+
+  .soc:hover {
+    transform: scale(1.1);        /* slightly bigger circle */
+    border-color: rgb(255, 255, 255);            /* border changes to pink on hover */
+  }
+
+  .soc:hover img {
+    filter: invert(47%) sepia(35%) saturate(543%) hue-rotate(198deg) brightness(89%);
+    transform: scale(1.2);         /* slightly bigger icon */
+  }
+
+}
